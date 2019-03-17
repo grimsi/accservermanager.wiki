@@ -5,6 +5,6 @@ Until then you have to install the dependencies yourself.
 2. Install [MongoDB](https://docs.mongodb.com/manual/installation/#tutorials)
 3. Set the configuration options in the "application.properties" file according to your needs
 4. [Set up the folder which contains all the server executables the backend will support](https://github.com/grimsi/accservermanager-backend/wiki/Set-up-the-server-executable-folder)
-5. Start the backend with the following command: `java -jar <path-to-backend>\backend-<version>.jar`
+5. Start the backend with the provided 'start.bat' or 'start.sh' files
 
 The backend should now be up and running!
