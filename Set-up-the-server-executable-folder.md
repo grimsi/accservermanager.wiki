@@ -4,7 +4,7 @@ Basically you have a folder that contains the server executables and the instanc
 This folder has a subfolder called "servers" which contains all supported server executables, each in its own subfolder.
 These subfolders have to be named after the version of the server executable and only need to contain the executable itself.
 
-This is an example of a valid folder tree:
+This is an example of a valid folder tree (you dont even have to create a "instances" folder, the backend will take care of it, just create the "servers" folder):
 ```
 C:\USERS\GRIMSI\ACCSERVERMANAGER
 ├───instances
