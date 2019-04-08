@@ -18,7 +18,7 @@ Here I want to show you a short comparison of every ACC server manager that I kn
 | Multiple Server versions | Yes | No |
 | Log Output in UI | No | Yes |
 | Result Output in UI | No | No (planned) |
-| Actively maintained | Yes (ACC 0.6) | Yes (ACC 0.6) |
+| Actively maintained | Yes (ACC 0.7) | Yes (ACC 0.6) |
 
 Conclusion: Both applications offer you the necessary core functionality to host and manage multiple ACC servers at once.
 Both of them offer unique features and have differences in performance, security and configurability.
