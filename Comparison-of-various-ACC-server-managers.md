@@ -4,12 +4,12 @@ Here I want to show you a short comparison of every ACC server manager that I kn
 |  | [grimsis ACC Server Manager](https://github.com/grimsi/accservermanager) | [gotzls ACC server manager](https://github.com/gotzl/accservermanager) |
 | ------- |:--------------------------:|:-------------------------:|
 | Technology | Angular, Java Spring, MongoDB | Python Django, SQLite |
-| Installation | complicated | very easy |
+| Installation | Docker: currently not supported<br>Linux: easy<br>Windows: hard | Docker: very easy<br>Linux: easy<br>Windows: hard |
 | Performance | Good (each server runs in its own container) | Very good |
 | Security | Very good | Good (each server runs in the host container) |
 | Configuration | Very flexible, but complex | Less flexible, but easier |
 | Flexibility | Very good (seperate frontend and backend) | Good (frontend and backend in one application) |
-| Documentation | Good | Very good |
+| Documentation | Good | OK |
 | Scalability | Very good (multiple containers) | Limited (just one container) |
 | Multiple instances | Yes | Yes |
 | Multiple events | Yes | Yes |
@@ -17,7 +17,7 @@ Here I want to show you a short comparison of every ACC server manager that I kn
 | Realtime UI | Yes | Partial |
 | Multiple Server versions | Yes | No |
 | Log Output in UI | No | Yes |
-| Result Output in UI | No | Yes |
+| Result Output in UI | No | No (planned) |
 | Actively maintained | Yes (ACC 0.6) | Yes (ACC 0.6) |
 
 Conclusion: Both applications offer you the necessary core functionality to host and manage multiple ACC servers at once.
