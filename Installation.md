@@ -33,7 +33,7 @@ Explanation:
 The following command will create a new container with the image "[grimsi/accservermanager](https://hub.docker.com/r/grimsi/accservermanager)" (which contains the server manager and its dependencies) and start the server manager. The first start may take a few minutes (because the server manager will download a few things) so please be patient.
 
 There are a few parameters that you have to configure:
-* "path to acc server manager folder": This is the **full** path to the folder you created which contains the servers and instances (for more information, [see this wiki article](https://github.com/grimsi/accservermanager/wiki/Set-up-the-server-executable-folder). This parameter has to be included **twice**.
+* "path to acc server manager folder": This is the **full** path to the folder you created which contains the servers and instances (for more information, [see this wiki article](https://github.com/grimsi/accservermanager/wiki/Set-up-the-server-executable-folder)). This parameter has to be included **twice**.
 * "username": The username used to login
 * "password": The password used to login
 * "version": This can be used to get a specific version of the server manager ([available versions](https://hub.docker.com/r/grimsi/accservermanager/tags)). Usually you should choose **latest** unless you really need a specific version
