@@ -4,7 +4,7 @@ Here I want to show you a short comparison of every ACC server manager that I kn
 |  | [grimsis ACC Server Manager](https://github.com/grimsi/accservermanager) | [gotzls ACC server manager](https://github.com/gotzl/accservermanager) |
 | ------- |:--------------------------:|:-------------------------:|
 | Technology | Angular, Java Spring, MongoDB | Python Django, SQLite |
-| Installation | Docker: currently not supported<br>Linux: easy<br>Windows: hard | Docker: very easy<br>Linux: easy<br>Windows: hard |
+| Installation | Docker: very easy<br>Linux: easy<br>Windows: hard | Docker: very easy<br>Linux: easy<br>Windows: hard |
 | Performance | Good (each server runs in its own container) | Very good |
 | Security | Very good | Good (each server runs in the host container) |
 | Configuration | Very flexible, but complex | Less flexible, but easier |
