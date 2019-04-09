@@ -1,7 +1,7 @@
 Currently there are two possibilities to install my ACC Server Manager.
 One of them is very easy and only requires you to install [Docker](https://docs.docker.com/install/) and the other one is a bit more complicated. Unfortunatly the first version does currently **not** work with Windows and Docker Desktop, but feel free to play around, maybe you will have more luck than I had 😄 
 
-Please also take a look at the article that shows you how to configure stuff.
+Please also take at [this page](https://github.com/grimsi/accservermanager/wiki/Configuration).
 
 ## Install the server manager in a docker container (currently only Linux):
 
