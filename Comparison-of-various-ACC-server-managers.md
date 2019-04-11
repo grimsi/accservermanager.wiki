@@ -1,4 +1,4 @@
-You should know that my application is currently not the only ACC server manager thats publicy available and each application comes with their own pros and cons.
+You should know that my application is currently not the only ACC server manager thats publicy available and each application comes with its own pros and cons.
 Here I want to show you a short comparison of every ACC server manager that I know of while being as neutral as possible to help you choose which application you want to install.
 
 |  | [grimsis ACC Server Manager](https://github.com/grimsi/accservermanager) | [gotzls ACC server manager](https://github.com/gotzl/accservermanager) |
