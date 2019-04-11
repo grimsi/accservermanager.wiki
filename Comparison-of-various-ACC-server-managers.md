@@ -16,8 +16,8 @@ Here I want to show you a short comparison of every ACC server manager that I kn
 | Multiple Users | No (planned) | Yes |
 | Realtime UI | Yes | Partial |
 | Multiple Server versions | Yes | No |
-| Log Output in UI | No | Yes |
-| Result Output in UI | No | No (planned) |
+| Log Output in UI | No (currently in progress) | Yes |
+| Result Output in UI | No (planned) | No (planned) |
 | Actively maintained | Yes (ACC 0.7) | Yes (ACC 0.6) |
 
 Conclusion: Both applications offer you the necessary core functionality to host and manage multiple ACC servers at once.
