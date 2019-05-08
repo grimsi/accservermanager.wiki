@@ -1,4 +1,4 @@
-**Welcome to the ACC Server Manager Backend wiki!**
+**Welcome to the ACC Server Manager wiki!**
 
 This software is able to accept server configurations from the user and start docker containers with corresponding ACC Servers running.
 Essentially this enables the user to create multiple configurations and manage as many server instances at once as he wants.
