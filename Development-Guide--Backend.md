@@ -5,7 +5,7 @@ The backend is a Java Spring Boot Application and makes use of [MongoDB](https:/
 To start developing you need to install the following applications:
 1. [Git](https://git-scm.com/downloads)
 2. [Docker](https://docs.docker.com/v17.12/install/)
-3. Java Development Kit 8+ ([Oracle](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)or [OpenJDK](https://adoptopenjdk.net/) is recommended)
+3. Java Development Kit 8+ ([Oracle](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or [OpenJDK](https://adoptopenjdk.net/) is recommended)
 4. [Apache Maven](https://maven.apache.org/download.cgi)
 
 It is also recommended to use one of the following IDEs:
