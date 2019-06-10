@@ -9,3 +9,6 @@
  [Installation](Installation)	
 
  [Configuration](Configuration)	
+
+# Developer guide
+ [Backend](https://github.com/grimsi/accservermanager/wiki/Development-Guide---Backend)
